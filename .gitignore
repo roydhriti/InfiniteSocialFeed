@@ -2,7 +2,7 @@
 node_modules/
 
 # Environment files
-.env
+# .env
 .env.*  # like .env.local, .env.production etc.
 
 # OS-specific files
@@ -25,7 +25,7 @@ coverage/
 .idea/
 
 # Dependency lockfiles (optional)
-package-lock.json
+# package-lock.json
 yarn.lock
 
 # Cache
